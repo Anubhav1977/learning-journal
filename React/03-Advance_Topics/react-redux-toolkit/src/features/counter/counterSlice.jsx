@@ -16,7 +16,7 @@ export const counterSlice = createSlice({
       state.value = 0;
     },
     incrementByAmount: (state, amount) => {
-      state.value += amount.payload;
+      state.value += Number(amount.payload);
     },
   },
 });
